@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>موسوعة الشيعة الكبرى الشاملة</title>
+    <style>
+        :root { --main-bg: #0f172a; --card-bg: #1e293b; --accent: #0d9488; --accent-hover: #14b8a6; --text: #f8fafc; }
+        body { font-family: system-ui, -apple-system, sans-serif; background-color: var(--main-bg); color: var(--text); margin: 0; padding: 15px; }
+        header { background: linear-gradient(135deg, #0f766e, #115e59); padding: 25px 15px; border-radius: 12px; text-align: center; margin-bottom: 20px; box-shadow: 0 4px 15px rgba(0,0,0,0.3); }
+        h1 { margin: 0 0 8px 0; font-size: 1.8rem; }
+        .nav-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 10px; margin-bottom: 25px; }
+        .nav-btn { background: var(--card-bg); color: var(--text); border: 1px solid #334155; padding: 12px 8px; border-radius: 8px; font-weight: bold; cursor: pointer; transition: 0.3s; font-size: 0.9rem; }
+        .nav-btn:hover, .nav-btn.active { background: var(--accent); border-color: var(--accent-hover); }
+        .section { background: var(--card-bg); padding: 20px; border-radius: 12px; border: 1px solid #334155; display: none; }
+        .section.active { display: block; }
+        .card { background: #0f172a; border: 1px solid #334155; border-radius: 8px; padding: 15px; margin-bottom: 12px; }
+        .card h3 { color: #2dd4bf; margin-top: 0; }
+        .quran-verse { font-size: 1.2rem; line-height: 2.2; text-align: justify; background: #090d16; padding: 15px; border-radius: 8px; border-right: 4px solid var(--accent); }
+        .translation { color: #94a3b8; font-size: 0.95rem; margin-top: 8px; }
+        .audio-player { width: 100%; margin-top: 10px; border-radius: 6px; }
+        .counter-box { text-align: center; padding: 30px 10px; }
+        .counter-num { font-size: 4rem; font-weight: bold; color: #2dd4bf; margin: 15px 0; }
+        .btn-circle { width: 100px; height: 100px; border-radius: 50%; background: var(--accent); border: none; color: white; font-size: 1.2rem; font-weight: bold; cursor: pointer; box-shadow: 0 0 15px rgba(13, 148, 136, 0.4); }
+        .btn-reset { background: #ef4444; border: none; color: white; padding: 8px 16px; border-radius: 6px; margin-top: 15px; cursor: pointer; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>موسوعة الشيعة الكبرى الشاملة</h1>
+        <p>القرآن الكريم • الأدعية والزيارات • المكتبة الصوتية • المقاتل والتراث • الأذكار • أمهات الكتب</p>
+    </header>
+
+    <div class="nav-grid">
+        <button class="nav-btn active" onclick="switchTab('quran', this)">القرآن الكريم</button>
+        <button class="nav-btn" onclick="switchTab('supplications', this)">الأدعية والزيارات</button>
+        <button class="nav-btn" onclick="switchTab('audio', this)">المكتبة الصوتية</button>
+        <button class="nav-btn" onclick="switchTab('maqatil', this)">المقاتل والتراث</button>
+        <button class="nav-btn" onclick="switchTab('tasbeeh', this)">المسبحة والأذكار</button>
+        <button class="nav-btn" onclick="switchTab('books', this)">أمهات الكتب</button>
+    </div>
+
+    <!-- قسم القرآن الكريم -->
+    <div id="quran" class="section active">
+        <h2>القرآن الكريم (مكتوب ومترجم)</h2>
+        <div class="card">
+            <h3>سورة الفاتحة</h3>
+            <div class="quran-verse">
+                بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ (1) الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ (2) الرَّحْمَٰنِ الرَّحِيمِ (3) مَالِكِ يَوْمِ الدِّينِ (4) إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ (5) اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ (6) صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ (7)
+            </div>
+            <div class="translation">
+                <strong>English Translation:</strong> In the name of Allah, the Entirely Merciful, the Especially Merciful. [All] praise is [due] to Allah, Lord of the worlds...
+            </div>
+        </div>
+    </div>
+
+    <!-- قسم الأدعية والزيارات والمناجاة -->
+    <div id="supplications" class="section">
+        <h2>الأدعية والزيارات والمناجاة مكتوبة</h2>
+        <div class="card">
+            <h3>دعاء كميل بن زياد</h3>
+            <p class="quran-verse">اللَّهُمَّ إِنِّي أَسْأَلُكَ بِرَحْمَتِكَ الَّتِي وَسِعَتْ كُلَّ شَيْءٍ، وَبِقُوَّتِكَ الَّتِي قَهَرْتَ بِهَا كُلَّ شَيْءٍ...</p>
+        </div>
+        <div class="card">
+            <h3>زيارة عاشوراء</h3>
+            <p class="quran-verse">السَّلامُ عَلَيْكَ يا أبا عَبْدِ اللهِ، السَّلامُ عَلَيْكَ يَا بْنَ رَسُولِ اللهِ...</p>
+        </div>
+        <div class="card">
+            <h3>المناجاة الشعبانية</h3>
+            <p class="quran-verse">اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَآلِ مُحَمَّدٍ، وَاسْمَعْ دُعَائِي إِذَا دَعَوْتُكَ...</p>
+        </div>
+    </div>
+
+    <!-- المكتبة الصوتية الشاملة -->
+    <div id="audio" class="section">
+        <h2>المكتبة الصوتية الشاملة</h2>
+        <div class="card">
+            <h3>تلاوات القرآن الكريم</h3>
+            <audio class="audio-player" controls src="https://server8.mp3quran.net/afs/001.mp3"></audio>
+        </div>
+        <div class="card">
+            <h3>الأدعية والزيارات الصوتية</h3>
+            <audio class="audio-player" controls src="https://www.w3schools.com/html/horse.mp3"></audio>
+        </div>
+        <div class="card">
+            <h3>المحاضرات الدينية والدروس</h3>
+            <audio class="audio-player" controls src="https://www.w3schools.com/html/horse.mp3"></audio>
+        </div>
+    </div>
+
+    <!-- المقاتل، التراث، الأناشيد -->
+    <div id="maqatil" class="section">
+        <h2>المقاتل، اللطميات التراثية والأناشيد</h2>
+        <div class="card">
+            <h3>مقتل الإمام الحسين (عليه السلام)</h3>
+            <audio class="audio-player" controls src="https://www.w3schools.com/html/horse.mp3"></audio>
+        </div>
+        <div class="card">
+            <h3>مقتل أمير المؤمنين علي (عليه السلام) ومقتل الزهراء (ع)</h3>
+            <audio class="audio-player" controls src="https://www.w3schools.com/html/horse.mp3"></audio>
+        </div>
+        <div class="card">
+            <h3>اللطميات التراثية والأناشيد الإسلامية</h3>
+            <audio class="audio-player" controls src="https://www.w3schools.com/html/horse.mp3"></audio>
+        </div>
+    </div>
+
+    <!-- المسبحة الإلكترونية والأذكار -->
+    <div id="tasbeeh" class="section">
+        <h2>المسبحة الإلكترونية والأذكار اليومية</h2>
+        <div class="card counter-box">
+            <h3>تسبيح الزهراء (عليها السلام)</h3>
+            <div class="counter-num" id="counter">0</div>
+            <button class="btn-circle" onclick="countUp()">سبّح</button>
+            <br>
+            <button class="btn-reset" onclick="resetCount()">إعادة ضبط</button>
+        </div>
+        <div class="card">
+            <h3>أذكار الصباح والمساء</h3>
+            <p>• أستغفر الله ربي وأتوب إليه (100 مرة)</p>
+            <p>• اللهم صل على محمد وآل محمد وعجل فرجهم (100 مرة)</p>
+        </div>
+    </div>
+
+    <!-- أمهات الكتب الشيعية -->
+    <div id="books" class="section">
+        <h2>أمهات الكتب الشيعية ومشاريع التفسير</h2>
+        <div class="card">
+            <h3>الكافي - الشيخ الكليني</h3>
+            <p><strong>الشرح والتوضيح:</strong> أحد أهم الكتب الأربعة الشيعية، يضم أحاديث العقيدة والأصول والفروع عن أهل البيت عليهم السلام.</p>
+        </div>
+        <div class="card">
+            <h3>نهج البلاغة - الشريف الرضي</h3>
+            <p><strong>الشرح والتوضيح:</strong> يجمع خطب ورسائل وحكم أمير المؤمنين علي بن أبي طالب (عليه السلام) وتفسير غريب كلامه.</p>
+        </div>
+        <div class="card">
+            <h3>من لا يحضره الفقية - الشيخ الصدوق</h3>
+            <p><strong>الشرح والتوضيح:</strong> كتاب فقهي حديثي يعتمد عليه العلماء في استنباط الأحكام الشرعية.</p>
+        </div>
+        <div class="card">
+            <h3>تفسير الميزان - العلامة الطباطبائي</h3>
+            <p><strong>الشرح والتوضيح:</strong> موسوعة قرآنية تعتمد على منهج تفسير القرآن بالقرآن وتبيان المفاهيم الإسلامية.</p>
+        </div>
+    </div>
+
+    <script>
+        function switchTab(tabId, btn) {
+            document.querySelectorAll('.section').forEach(el => el.classList.remove('active'));
+            document.querySelectorAll('.nav-btn').forEach(el => el.classList.remove('active'));
+            document.getElementById(tabId).classList.add('active');
+            btn.classList.add('active');
+        }
+
+        let count = 0;
+        function countUp() {
+            count++;
+            document.getElementById('counter').innerText = count;
+        }
+        function resetCount() {
+            count = 0;
+            document.getElementById('counter').innerText = count;
+        }
+    </script>
+</body>
+  </html>
